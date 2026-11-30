@@ -25,7 +25,7 @@ RUN dnf install -y \
     && dnf clean all
 
 # renovate: datasource=forgejo-releases depName=projects/Ryubing
-ARG RYUJINX_VERSION=1.3.3
+ARG RYUJINX_VERSION=1.4.0
 RUN curl -fsSL --retry 5 --retry-all-errors --retry-delay 2 --retry-max-time 120 \
       -o /tmp/ryujinx.tar.gz \
       "https://git.ryujinx.app/projects/Ryubing/releases/download/${RYUJINX_VERSION}/ryujinx-${RYUJINX_VERSION}-linux_x64.tar.gz" && \
